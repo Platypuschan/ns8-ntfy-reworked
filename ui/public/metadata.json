@@ -1,10 +1,12 @@
 {
   "name": "ntfy Reworked",
   "description": {
-    "en": "Self-hosted push notifications for NethServer 8 with customizable server configuration.",
-    "de": "Selbst gehostete Push-Benachrichtigungen für NethServer 8 mit anpassbarer Serverkonfiguration."
+    "en": "ntfy push server for your own use, fully manageable in the NS8 interface: users, tokens and topic permissions, server configuration editor, mail through the NS8 smarthost, iOS instant notifications and consistent NS8 backup.",
+    "de": "ntfy-Push-Server für den eigenen Bedarf, komplett in der NS8-Oberfläche verwaltbar: Benutzer, Tokens und Topic-Rechte, Serverkonfiguration im Editor, Mailversand über den NS8-Smarthost, iOS-Sofortbenachrichtigungen und konsistentes NS8-Backup."
   },
-  "categories": ["communication"],
+  "categories": [
+    "communication"
+  ],
   "authors": [
     {
       "name": "Platypuschan"
