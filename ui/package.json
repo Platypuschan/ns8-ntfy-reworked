@@ -39,7 +39,7 @@
     "vite": "^7.3.6"
   },
   "resolutions": {
-    "node-gyp/undici": "8.12.4"
+    "node-gyp/undici": "8.14.1"
   },
-  "packageManager": "yarn@4.18.1"
+  "packageManager": "yarn@4.19.0"
 }
